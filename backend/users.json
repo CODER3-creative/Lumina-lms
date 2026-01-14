@@ -1,0 +1,29 @@
+[
+    {
+        "id": "user-1",
+        "name": "MANASA",
+        "email": "Manasa@gmail.com",
+        "password": "MANASA",
+        "role": "student",
+        "branch": "General Studies",
+        "className": "Year 1"
+    },
+    {
+        "id": "user-2",
+        "name": "MANASA",
+        "email": "manasa@gmail.com",
+        "password": "MANASA",
+        "role": "student",
+        "branch": "General Studies",
+        "className": "Year 1"
+    },
+    {
+        "id": "user-3",
+        "name": "Sonali",
+        "email": "a@gmail.com",
+        "password": "MANASA",
+        "role": "instructor",
+        "branch": "",
+        "className": ""
+    }
+]
